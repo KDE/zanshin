@@ -8,6 +8,7 @@
 #include <KConfig>
 #include <KConfigGroup>
 #include <KSharedConfig>
+#include <kconfig_version.h>
 
 using namespace Akonadi;
 
@@ -36,7 +37,11 @@ void StorageSettings::setDefaultCollection(const Collection &collection)
 
     KConfigGroup config(KSharedConfig::openConfig(), "General");
     config.writeEntry("defaultCollection", QString::number(collection.id()));
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    config.syncNow();
+#else
     config.sync();
+#endif
     emit defaultCollectionChanged(collection);
 }
 

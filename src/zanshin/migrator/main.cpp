@@ -4,11 +4,12 @@
  * SPDX-License-Identifier: GPL-2.0-only OR GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL
  */
 
-#include <QApplication>
-#include <KConfigGroup>
-#include <KSharedConfig>
 #include "zanshin021migrator.h"
 #include "zanshincontextitemsmigrator.h"
+#include <KConfigGroup>
+#include <KSharedConfig>
+#include <QApplication>
+#include <kconfig_version.h>
 
 int main(int argc, char **argv)
 {
@@ -35,7 +36,11 @@ int main(int argc, char **argv)
         group.writeEntry("MigratedTags", true);
     }
 
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    config->syncNow();
+#else
     config->sync();
+#endif
 
     return 0;
 }
