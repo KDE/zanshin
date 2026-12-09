@@ -1,0 +1,656 @@
+# Greek translation of Zanshin.
+# This file is distributed under the same license as the Zanshin package.
+# SPDX-FileCopyrightText: 2026 Petros Vidalis <pvidalis@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: zanshin\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-04-17 00:45+0000\n"
+"PO-Revision-Date: 2026-12-07 22:29+0200\n"
+"Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
+"Language-Team: Greek <kde-i18n-el@kde.org>\n"
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Lokalize 25.12.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Πέτρος Βιδάλης"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "pvidalis@gmail.com"
+
+#: src/akonadi/akonadiconfigdialog.cpp:36
+#, kde-format
+msgctxt "@title:window"
+msgid "Configure"
+msgstr "Διαμόρφωση"
+
+#: src/akonadi/akonadiconfigdialog.cpp:40
+#, kde-format
+msgid ""
+"Please select or create a resource which will be used by the application to "
+"store and query its TODOs."
+msgstr ""
+"Επιλέξτε ή δημιουργήστε έναν πόρο στον οποίο η εφαρμογή θα αποθηκεύει και θα "
+"αναζητά τις εργασίες της."
+
+#: src/akonadi/akonadiconfigdialog.cpp:50
+#, kde-format
+msgid "Add resource"
+msgstr "Προσθήκη πόρου"
+
+#: src/akonadi/akonadiconfigdialog.cpp:57
+#, kde-format
+msgid "Remove resource"
+msgstr "Αφαίρεση πόρου"
+
+#: src/akonadi/akonadiconfigdialog.cpp:64
+#, kde-format
+msgid "Configure resource..."
+msgstr "Διαμόρφωση πόρου…"
+
+#: src/akonadi/akonadiconfigdialog.cpp:122
+#, kde-format
+msgid "Multiple Agent Deletion"
+msgstr "Διαγραφή πολλών πρακτόρων"
+
+#: src/akonadi/akonadiconfigdialog.cpp:123
+#, kde-format
+msgid "Do you really want to delete the selected agent instances?"
+msgstr "Θέλετε πράγματι να διαγράψετε τις επιλεγμένες παρουσίες πρακτόρων;"
+
+#: src/akonadi/akonaditaskrepository.cpp:50
+#, kde-format
+msgid "Could not find a collection to store the task into!"
+msgstr "Δεν βρέθηκε συλλογή για την αποθήκευση της εργασίας!"
+
+#: src/akonadi/akonaditaskrepository.cpp:197
+#, kde-format
+msgid "Could not associate '%1', it is an ancestor of '%2'"
+msgstr "Δεν ήταν δυνατή η συσχέτιση του «%1». Είναι πρόγονος του «%2»."
+
+#: src/presentation/alltaskspagemodel.cpp:35
+#, kde-format
+msgid "Cannot add task %1"
+msgstr "Δεν ήταν δυνατή η προσθήκη της εργασίας %1"
+
+#: src/presentation/alltaskspagemodel.cpp:46
+#, kde-format
+msgid "Cannot remove task %1"
+msgstr "Δεν ήταν δυνατή η αφαίρεση της εργασίας %1"
+
+#: src/presentation/alltaskspagemodel.cpp:56
+#: src/presentation/contextpagemodel.cpp:70
+#: src/presentation/inboxpagemodel.cpp:55
+#: src/presentation/projectpagemodel.cpp:67
+#: src/presentation/workdaypagemodel.cpp:61
+#, kde-format
+msgid "Cannot promote task %1 to be a project"
+msgstr "Δεν ήταν δυνατή η μετατροπή της εργασίας %1 σε έργο"
+
+#: src/presentation/alltaskspagemodel.cpp:97
+#: src/presentation/editormodel.cpp:389
+#, kde-format
+msgid "Cannot modify task %1"
+msgstr "Δεν ήταν δυνατή η τροποποίηση της εργασίας %1"
+
+#: src/presentation/alltaskspagemodel.cpp:122
+#: src/presentation/contextpagemodel.cpp:140
+#: src/presentation/inboxpagemodel.cpp:111
+#: src/presentation/workdaypagemodel.cpp:117
+#, kde-format
+msgid "Cannot move task %1 as sub-task of %2"
+msgstr "Δεν ήταν δυνατή η μετακίνηση της εργασίας %1 ως υποεργασίας της %2"
+
+#: src/presentation/alltaskspagemodel.cpp:125
+#: src/presentation/inboxpagemodel.cpp:114
+#: src/presentation/workdaypagemodel.cpp:125
+#, kde-format
+msgid "Cannot deparent task %1 from its parent"
+msgstr "Δεν ήταν δυνατή η αποσύνδεση της εργασίας %1 από τη γονική εργασία της"
+
+#: src/presentation/availablepagesmodel.cpp:111
+#, kde-format
+msgid "Cannot add project %1 in dataSource %2"
+msgstr "Δεν ήταν δυνατή η προσθήκη του έργου %1 στην πηγή δεδομένων %2"
+
+#: src/presentation/availablepagesmodel.cpp:119
+#, kde-format
+msgid "Cannot add context %1"
+msgstr "Δεν ήταν δυνατή η προσθήκη του πλαισίου %1"
+
+#: src/presentation/availablepagesmodel.cpp:127
+#, kde-format
+msgid "Cannot remove project %1"
+msgstr "Δεν ήταν δυνατή η αφαίρεση του έργου %1"
+
+#: src/presentation/availablepagesmodel.cpp:130
+#, kde-format
+msgid "Cannot remove context %1"
+msgstr "Δεν ήταν δυνατή η αφαίρεση του πλαισίου %1"
+
+#: src/presentation/availablepagesmodel.cpp:139
+#, kde-format
+msgid "Inbox"
+msgstr "Εισερχόμενα"
+
+#: src/presentation/availablepagesmodel.cpp:141
+#, kde-format
+msgid "Workday"
+msgstr "Ημέρα εργασίας"
+
+#: src/presentation/availablepagesmodel.cpp:143
+#, kde-format
+msgid "Projects"
+msgstr "Έργα"
+
+#: src/presentation/availablepagesmodel.cpp:145
+#, kde-format
+msgid "Contexts"
+msgstr "Πλαίσια"
+
+#: src/presentation/availablepagesmodel.cpp:147
+#, kde-format
+msgid "All Tasks"
+msgstr "Όλες οι εργασίες"
+
+#: src/presentation/availablepagesmodel.cpp:246
+#, kde-format
+msgid "Cannot modify project %1"
+msgstr "Δεν ήταν δυνατή η τροποποίηση του έργου %1"
+
+#: src/presentation/availablepagesmodel.cpp:251
+#, kde-format
+msgid "Cannot modify context %1"
+msgstr "Δεν ήταν δυνατή η τροποποίηση του πλαισίου %1"
+
+#: src/presentation/availablepagesmodel.cpp:270
+#, kde-format
+msgid "Cannot add %1 to project %2"
+msgstr "Δεν ήταν δυνατή η προσθήκη του %1 στο έργο %2"
+
+#: src/presentation/availablepagesmodel.cpp:276
+#, kde-format
+msgid "Cannot add %1 to context %2"
+msgstr "Δεν ήταν δυνατή η προσθήκη του %1 στο πλαίσιο %2"
+
+#: src/presentation/availablepagesmodel.cpp:282
+#, kde-format
+msgid "Cannot move %1 to Inbox"
+msgstr "Δεν ήταν δυνατή η μετακίνηση του %1 στα Εισερχόμενα"
+
+#: src/presentation/availablepagesmodel.cpp:286
+#, kde-format
+msgid "Cannot move task %1 to Inbox"
+msgstr "Δεν ήταν δυνατή η μετακίνηση της εργασίας %1 στα Εισερχόμενα"
+
+#: src/presentation/availablepagesmodel.cpp:295
+#, kde-format
+msgid "Cannot update task %1 to Workday"
+msgstr "Δεν ήταν δυνατή η ένταξη της εργασίας %1 στην «Ημέρα εργασίας»"
+
+#: src/presentation/availablesourcesmodel.cpp:97
+#, kde-format
+msgid "Cannot modify source %1"
+msgstr "Δεν ήταν δυνατή η τροποποίηση της πηγής %1"
+
+#: src/presentation/contextpagemodel.cpp:50
+#, kde-format
+msgid "Cannot add task %1 in context %2"
+msgstr "Δεν ήταν δυνατή η προσθήκη της εργασίας %1 στο πλαίσιο %2"
+
+#: src/presentation/contextpagemodel.cpp:61
+#, kde-format
+msgid "Cannot remove task %1 from context %2"
+msgstr "Δεν ήταν δυνατή η αφαίρεση της εργασίας %1 από το πλαίσιο %2"
+
+#: src/presentation/contextpagemodel.cpp:111
+#, kde-format
+msgid "Cannot modify task %1 in context %2"
+msgstr "Δεν ήταν δυνατή η τροποποίηση της εργασίας %1 στο πλαίσιο %2"
+
+#: src/presentation/contextpagemodel.cpp:143
+#, kde-format
+msgid "Cannot dissociate task %1 from its parent"
+msgstr "Δεν ήταν δυνατή η αποσύνδεση της εργασίας %1 από τη γονική εργασία της"
+
+#: src/presentation/inboxpagemodel.cpp:35
+#, kde-format
+msgid "Cannot add task %1 in Inbox"
+msgstr "Δεν ήταν δυνατή η προσθήκη της εργασίας %1 στα Εισερχόμενα"
+
+#: src/presentation/inboxpagemodel.cpp:46
+#, kde-format
+msgid "Cannot remove task %1 from Inbox"
+msgstr "Δεν ήταν δυνατή η αφαίρεση της εργασίας %1 από τα Εισερχόμενα"
+
+#: src/presentation/inboxpagemodel.cpp:96
+#, kde-format
+msgid "Cannot modify task %1 in Inbox"
+msgstr "Δεν ήταν δυνατή η τροποποίηση της εργασίας %1 στα Εισερχόμενα"
+
+#: src/presentation/projectpagemodel.cpp:47
+#, kde-format
+msgid "Cannot add task %1 in project %2"
+msgstr "Δεν ήταν δυνατή η προσθήκη της εργασίας %1 στο έργο %2"
+
+#: src/presentation/projectpagemodel.cpp:58
+#, kde-format
+msgid "Cannot remove task %1 from project %2"
+msgstr "Δεν ήταν δυνατή η αφαίρεση της εργασίας %1 από το έργο %2"
+
+#: src/presentation/projectpagemodel.cpp:108
+#, kde-format
+msgid "Cannot modify task %1 in project %2"
+msgstr "Δεν ήταν δυνατή η τροποποίηση της εργασίας %1 στο έργο %2"
+
+#: src/presentation/projectpagemodel.cpp:134
+#, kde-format
+msgid "Cannot move task %1 as a sub-task of %2"
+msgstr "Δεν ήταν δυνατή η μετακίνηση της εργασίας %1 ως υποεργασίας της %2"
+
+#: src/presentation/runningtaskmodel.cpp:46
+#, kde-format
+msgid "Cannot update task %1 to 'not running'"
+msgstr "Δεν ήταν δυνατή η σήμανση της εργασίας %1 ως «Δεν εκτελείται»"
+
+#: src/presentation/runningtaskmodel.cpp:54
+#, kde-format
+msgid "Cannot update task %1 to 'running'"
+msgstr "Δεν ήταν δυνατή η σήμανση της εργασίας %1 ως «Εκτελείται»"
+
+#: src/presentation/workdaypagemodel.cpp:40
+#, kde-format
+msgid "Cannot add task %1 in Workday"
+msgstr "Δεν ήταν δυνατή η προσθήκη της εργασίας %1 στην «Ημέρα εργασίας»"
+
+#: src/presentation/workdaypagemodel.cpp:51
+#, kde-format
+msgid "Cannot remove task %1 from Workday"
+msgstr "Δεν ήταν δυνατή η αφαίρεση της εργασίας %1 από την «Ημέρα εργασίας»"
+
+#: src/presentation/workdaypagemodel.cpp:102
+#, kde-format
+msgid "Cannot modify task %1 in Workday"
+msgstr "Δεν ήταν δυνατή η τροποποίηση της εργασίας %1 στην «Ημέρα εργασίας»"
+
+#: src/widgets/applicationcomponents.cpp:48
+#, kde-format
+msgid "Move Task"
+msgstr "Μετακίνηση εργασίας"
+
+#: src/widgets/availablepagesview.cpp:50
+#, kde-format
+msgid "New Project"
+msgstr "Νέο έργο"
+
+#: src/widgets/availablepagesview.cpp:56
+#, kde-format
+msgid "New Context"
+msgstr "Νέο πλαίσιο"
+
+#: src/widgets/availablepagesview.cpp:62
+#, kde-format
+msgid "Remove Page"
+msgstr "Αφαίρεση σελίδας"
+
+#: src/widgets/availablepagesview.cpp:91
+#, kde-format
+msgid "Previous Page"
+msgstr "Προηγούμενη σελίδα"
+
+#: src/widgets/availablepagesview.cpp:98
+#, kde-format
+msgid "Next Page"
+msgstr "Επόμενη σελίδα"
+
+#: src/widgets/availablepagesview.cpp:105
+#, kde-format
+msgid "Go to Page..."
+msgstr "Μετάβαση σε σελίδα…"
+
+#: src/widgets/availablepagesview.cpp:240
+#, kde-format
+msgctxt "@title:window"
+msgid "Add a context"
+msgstr "Προσθήκη πλαισίου"
+
+#: src/widgets/availablepagesview.cpp:265
+#, kde-format
+msgid "Delete Project"
+msgstr "Διαγραφή έργου"
+
+#: src/widgets/availablepagesview.cpp:266
+#, kde-format
+msgid "Do you really want to delete the project '%1', with all its actions?"
+msgstr ""
+"Θέλετε πράγματι να διαγράψετε το έργο «%1» μαζί με όλες τις εργασίες του;"
+
+#: src/widgets/availablepagesview.cpp:268
+#, kde-format
+msgid "Delete Context"
+msgstr "Διαγραφή πλαισίου"
+
+#: src/widgets/availablepagesview.cpp:269
+#, kde-format
+msgid "Do you really want to delete the context '%1'?"
+msgstr "Θέλετε πράγματι να διαγράψετε το πλαίσιο «%1»;"
+
+#: src/widgets/availablesourcesview.cpp:53
+#, kde-format
+msgid "Use as Default Source"
+msgstr "Χρήση ως προεπιλεγμένης πηγής"
+
+#: src/widgets/availablesourcesview.cpp:74
+#, kde-format
+msgid "Configure %1..."
+msgstr "Διαμόρφωση του %1…"
+
+#: src/widgets/editorview.cpp:30
+#, kde-format
+msgid "Add Attachment"
+msgstr "Προσθήκη συνημμένου"
+
+#: src/widgets/editorview.cpp:35
+#, kde-format
+msgid "Never"
+msgstr "Ποτέ"
+
+#: src/widgets/editorview.cpp:36
+#, kde-format
+msgid "Daily"
+msgstr "Καθημερινά"
+
+#: src/widgets/editorview.cpp:37
+#, kde-format
+msgid "Weekly"
+msgstr "Κάθε εβδομάδα"
+
+#: src/widgets/editorview.cpp:38
+#, kde-format
+msgid "Monthly"
+msgstr "Κάθε μήνα"
+
+#: src/widgets/editorview.cpp:39
+#, kde-format
+msgid "Yearly"
+msgstr "Κάθε έτος"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, EditorView)
+#. i18n: ectx: property (text), widget (QListView, attachmentList)
+#: src/widgets/editorview.ui:14 src/widgets/editorview.ui:184
+#: src/zanshin/app/main.cpp:89
+#, kde-format
+msgid "Editor"
+msgstr "Επεξεργαστής"
+
+#. i18n: ectx: property (text), widget (QLabel, dueDateLabel)
+#: src/widgets/editorview.ui:41
+#, kde-format
+msgid "D&ue Date "
+msgstr "Ημερομηνία &λήξης "
+
+#. i18n: ectx: property (text), widget (QCheckBox, doneButton)
+#: src/widgets/editorview.ui:62 src/widgets/runningtaskwidget.cpp:53
+#, kde-format
+msgid "Done"
+msgstr "Ολοκληρώθηκε"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, addAttachmentButton)
+#: src/widgets/editorview.ui:86
+#, kde-format
+msgid "Add Attachment..."
+msgstr "Προσθήκη συνημμένου…"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, removeAttachmentButton)
+#: src/widgets/editorview.ui:100
+#, kde-format
+msgid "Remove Attachment"
+msgstr "Αφαίρεση συνημμένου"
+
+#. i18n: ectx: property (text), widget (QPushButton, startTodayButton)
+#: src/widgets/editorview.ui:121
+#, kde-format
+msgid "Select for &Today"
+msgstr "Επιλογή για &σήμερα"
+
+#. i18n: ectx: property (text), widget (QLabel, recurrenceLabel)
+#: src/widgets/editorview.ui:130
+#, kde-format
+msgid "&Recurrence"
+msgstr "&Επανάληψη"
+
+#. i18n: ectx: property (text), widget (QLabel, startDateLabel)
+#: src/widgets/editorview.ui:146
+#, kde-format
+msgid "St&art Date"
+msgstr "Ημερομηνία έ&ναρξης"
+
+#: src/widgets/filterwidget.cpp:29
+#, kde-format
+msgid "Sort by title"
+msgstr "Ταξινόμηση κατά τίτλο"
+
+#: src/widgets/filterwidget.cpp:30
+#, kde-format
+msgid "Sort by date"
+msgstr "Ταξινόμηση κατά ημερομηνία"
+
+#. i18n: ectx: property (placeholderText), widget (QLineEdit, filterEdit)
+#: src/widgets/filterwidget.ui:31 src/widgets/pageview.cpp:202
+#, kde-format
+msgid "Filter..."
+msgstr "Φιλτράρισμα…"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, descendingButton)
+#: src/widgets/filterwidget.ui:65
+#, kde-format
+msgid "Sort in descending order"
+msgstr "Ταξινόμηση σε φθίνουσα σειρά"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, ascendingButton)
+#: src/widgets/filterwidget.ui:88
+#, kde-format
+msgid "Sort in ascending order"
+msgstr "Ταξινόμηση σε αύξουσα σειρά"
+
+#: src/widgets/itemdelegate.cpp:47
+#, kde-format
+msgid "Project: %1"
+msgstr "Έργο: %1"
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, NameAndDataSourceDialog)
+#: src/widgets/nameanddatasourcedialog.ui:14
+#, kde-format
+msgid "Add a project"
+msgstr "Προσθήκη έργου"
+
+#. i18n: ectx: property (text), widget (QLabel, nameLabel)
+#: src/widgets/nameanddatasourcedialog.ui:25
+#, kde-format
+msgid "Name"
+msgstr "Όνομα"
+
+#. i18n: ectx: property (text), widget (QLabel, sourceLabel)
+#: src/widgets/nameanddatasourcedialog.ui:42
+#, kde-format
+msgid "Source"
+msgstr "Πηγή"
+
+#: src/widgets/pageview.cpp:158
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Type and press enter to add a task"
+msgstr "Πληκτρολογήστε και πατήστε Enter για να προσθέσετε μια εργασία"
+
+#: src/widgets/pageview.cpp:175
+#, kde-format
+msgid "New Task"
+msgstr "Νέα εργασία"
+
+#: src/widgets/pageview.cpp:188
+#, kde-format
+msgid "Remove Task"
+msgstr "Αφαίρεση εργασίας"
+
+#: src/widgets/pageview.cpp:196
+#, kde-format
+msgid "Promote Task as Project"
+msgstr "Μετατροπή εργασίας σε έργο"
+
+#: src/widgets/pageview.cpp:210
+#, kde-format
+msgid "Show done tasks"
+msgstr "Εμφάνιση ολοκληρωμένων εργασιών"
+
+#: src/widgets/pageview.cpp:218
+#, kde-format
+msgid "Show future tasks"
+msgstr "Εμφάνιση μελλοντικών εργασιών"
+
+#: src/widgets/pageview.cpp:244
+#, kde-format
+msgid "Start Now"
+msgstr "Έναρξη τώρα"
+
+#: src/widgets/pageview.cpp:362
+#, kde-format
+msgid "Type and press enter to add an item"
+msgstr "Πληκτρολογήστε και πατήστε Enter για να προσθέσετε ένα στοιχείο"
+
+#: src/widgets/pageview.cpp:388
+#, kde-format
+msgid "Do you really want to delete the selected items and their children?"
+msgstr ""
+"Θέλετε πράγματι να διαγράψετε τα επιλεγμένα στοιχεία και τα υποστοιχεία τους;"
+
+#: src/widgets/pageview.cpp:390
+#, kde-format
+msgid "Do you really want to delete the selected items?"
+msgstr "Θέλετε πράγματι να διαγράψετε τα επιλεγμένα στοιχεία;"
+
+#: src/widgets/pageview.cpp:398
+#, kde-format
+msgid "Do you really want to delete the selected task and all its children?"
+msgstr ""
+"Θέλετε πράγματι να διαγράψετε την επιλεγμένη εργασία και όλες τις "
+"υποεργασίες της;"
+
+#: src/widgets/pageview.cpp:402
+#, kde-format
+msgid "Delete Tasks"
+msgstr "Διαγραφή εργασιών"
+
+#: src/widgets/quickselectdialog.cpp:30
+#, kde-format
+msgctxt "@title:window"
+msgid "Quick Select Dialog"
+msgstr "Γρήγορη επιλογή"
+
+#: src/widgets/quickselectdialog.cpp:32 src/widgets/quickselectdialog.cpp:70
+#, kde-format
+msgid "You can start typing to filter the list of available pages"
+msgstr "Πληκτρολογήστε για να φιλτράρετε τη λίστα των διαθέσιμων σελίδων"
+
+#: src/widgets/quickselectdialog.cpp:72
+#, kde-format
+msgid "Path: %1"
+msgstr "Διαδρομή: %1"
+
+#: src/widgets/runningtaskwidget.cpp:39
+#, kde-format
+msgctxt "@title:window"
+msgid "Zanshin Running Task Banner"
+msgstr "Ένδειξη εργασίας σε εξέλιξη του Zanshin"
+
+#: src/widgets/runningtaskwidget.cpp:49
+#, kde-format
+msgid "Stop"
+msgstr "Διακοπή"
+
+#: src/zanshin/app/aboutdata.cpp:14
+#, kde-format
+msgid "Zanshin Tasks"
+msgstr "Εργασίες Zanshin"
+
+#: src/zanshin/app/aboutdata.cpp:15
+#, kde-format
+msgid ""
+"A Getting Things Done application which aims at getting your mind like water"
+msgstr ""
+"Μια εφαρμογή που ακολουθεί τη μέθοδο Getting Things Done για να έχετε καθαρό "
+"μυαλό"
+
+#: src/zanshin/app/aboutdata.cpp:17
+#, kde-format
+msgid "Copyright 2008-2016, Kevin Ottens <ervin@kde.org>"
+msgstr "Πνευματικά δικαιώματα 2008-2016, Kevin Ottens <ervin@kde.org>"
+
+#: src/zanshin/app/aboutdata.cpp:19
+#, kde-format
+msgctxt "@info:credit"
+msgid "Kevin Ottens"
+msgstr "Kevin Ottens"
+
+#: src/zanshin/app/aboutdata.cpp:20
+#, kde-format
+msgid "Lead Developer"
+msgstr "Επικεφαλής ανάπτυξης"
+
+#: src/zanshin/app/aboutdata.cpp:23
+#, kde-format
+msgctxt "@info:credit"
+msgid "Mario Bensi"
+msgstr "Mario Bensi"
+
+#: src/zanshin/app/aboutdata.cpp:24 src/zanshin/app/aboutdata.cpp:28
+#, kde-format
+msgid "Developer"
+msgstr "Προγραμματιστής"
+
+#: src/zanshin/app/aboutdata.cpp:27
+#, kde-format
+msgctxt "@info:credit"
+msgid "Franck Arrecot"
+msgstr "Franck Arrecot"
+
+#: src/zanshin/app/main.cpp:81
+#, kde-format
+msgid "Sources"
+msgstr "Πηγές"
+
+#: src/zanshin/app/main.cpp:85
+#, kde-format
+msgid "Pages"
+msgstr "Σελίδες"
+
+#. i18n: ectx: Menu (go)
+#: src/zanshin/app/zanshinui.rc:15 src/zanshin/kontact/zanshin_part.rc:15
+#, kde-format
+msgid "&Go"
+msgstr "&Μετάβαση"
+
+#. i18n: ectx: Menu
+#: src/zanshin/app/zanshinui.rc:27
+#, kde-format
+msgid "&Panels"
+msgstr "&Πίνακες"
+
+#. i18n: ectx: ToolBar (mainToolBar)
+#: src/zanshin/app/zanshinui.rc:35 src/zanshin/kontact/zanshin_part.rc:27
+#, kde-format
+msgctxt "@title:menu"
+msgid "Main Toolbar"
+msgstr "Κύρια γραμμή εργαλείων"
+
+#: src/zanshin/runner/zanshinrunner.cpp:56
+#, kde-format
+msgid "Add \"%1\" to your todo list"
+msgstr "Προσθήκη του «%1» στη λίστα εργασιών σας"
