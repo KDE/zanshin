@@ -17,6 +17,7 @@
   <name xml:lang="cs">Zanshin</name>
   <name xml:lang="da">Zanshin</name>
   <name xml:lang="de">Zanshin</name>
+  <name xml:lang="el">Zanshin</name>
   <name xml:lang="en-GB">Zanshin</name>
   <name xml:lang="eo">Zanshin</name>
   <name xml:lang="es">Zanshin</name>
@@ -57,6 +58,7 @@
   <summary xml:lang="cs">Aplikace pro správu úkolů</summary>
   <summary xml:lang="da">Program til håndtering af gøremål</summary>
   <summary xml:lang="de">Anwendung zur Aufgabenverwaltung</summary>
+  <summary xml:lang="el">Εφαρμογή διαχείρισης εργασιών</summary>
   <summary xml:lang="en-GB">To Do Management Application</summary>
   <summary xml:lang="eo">Por Fari Administrado-Apliko</summary>
   <summary xml:lang="es">Aplicación de gestión de tareas pendientes</summary>
@@ -103,6 +105,7 @@
     <p xml:lang="cs">Zanshin je výkonná, ale jednoduchá aplikace pro správu vašich každodenních činností. Pomáhá vám organizovat a snižovat kognitivní tlak z toho, co musíte udělat v práci a osobním životě. Už nikdy na nic nezapomenete a vaše mysl bude klidná jako voda.</p>
     <p xml:lang="da">Zanshin er et kraftfuldt men alligevel simpelt program til at håndtere dine daglige handlinger. Den hjælper dig med at organisere og reducere det kongnitive pres i forbindelse med job og det personlige liv. Du vil aldrig glemme noget længere, med tanker som var de vand.</p>
     <p xml:lang="de">Zanshin ist eine leistungsstarke und dennoch einfache Anwendung zur Verwaltung Ihrer täglichen Aktivitäten. Es hilft Ihnen beim Organisieren Ihrer privaten und Arbeitsaufgaben und reduziert auf diese Weise den psychischen Druck. Sie werden nie mehr etwas vergessen und behalten einen klaren Kopf.</p>
+    <p xml:lang="el">Το Zanshin είναι μια απλή αλλά ισχυρή εφαρμογή για τη διαχείριση των καθημερινών σας υποχρεώσεων. Σας βοηθά να οργανώσετε όσα έχετε να κάνετε στη δουλειά και στην προσωπική σας ζωή, χωρίς να χρειάζεται να τα θυμάστε όλα. Έτσι δεν ξεχνάτε τίποτα και κρατάτε το μυαλό σας καθαρό.</p>
     <p xml:lang="en-GB">Zanshin is a powerful yet simple application for managing your day to day actions. It helps you organise and reduce the cognitive pressure of what one has to do in his job and personal life. You'll never forget anything any more, getting your mind like water.</p>
     <p xml:lang="eo">Zanshin estas potenca sed simpla aplikaĵo por administri viajn ĉiutagajn agojn. Ĝi helpas vin organizi kaj redukti la kognan premon de tio, kion oni devas fari en sia laboro kaj persona vivo. Vi neniam plu forgesos ion ajn, farante vian menson kiel akvon.</p>
     <p xml:lang="es">Zanshin es una potente a la vez que sencilla aplicación para la gestión de acciones diarias. Le ayudad a organizar y reducir la presión cognitiva de todo lo que debe hacer en el trabajo y en su vida personal. Nunca volverá a olvidarse de nada, haciendo que su mente sea clara como el agua.</p>
@@ -142,6 +145,7 @@
     <p xml:lang="ca-valencia">Arreplega</p>
     <p xml:lang="cs">Sbírka</p>
     <p xml:lang="de">Sammeln</p>
+    <p xml:lang="el">Συλλογή</p>
     <p xml:lang="en-GB">Collect</p>
     <p xml:lang="eo">Kolekti</p>
     <p xml:lang="es">Recopilar</p>
@@ -179,6 +183,7 @@
     <p xml:lang="ca-valencia">Esteu amoïnat/da per si heu oblidat alguna cosa? Teniu pèrdues inesperades de memòria? Zanshin és ací per ajudar-vos. Podeu arreplegar les vostres tasques i alliberar la ment. Prompte deixareu de queixar-vos del que probablement vau oblidar o del que s'ha de fer. Només activeu Zanshin, sempre que s'arreplegue alguna cosa, segur que ho trobareu ací.</p>
     <p xml:lang="cs">Máte obavy, že něco zapomenete? Trpíte neočekávanými výpadky paměti? Zanshin je tu, aby vám pomohl. Můžete si zaznamenávat své úkoly a uvolnit si mysl. Brzy přestanete slyšet ten hlas, který vás neustále napomíná, co jste pravděpodobně zapomněli nebo co byste měli udělat. Stačí spustit Zanshin a jakmile něco zaznamenáte, určitě to tam najdete.</p>
     <p xml:lang="de">Haben Sie Angst, etwas zu vergessen? Oder haben Sie unerwartete Erinnerungslücken? Zanshin hilft Ihnen, dies zu ändern. Sie können Ihre Aufgaben erfassen und so einen freien Kopf behalten. Bald verstummt Ihre innere Stimme, die Ihnen sagt, dass Sie wahrscheinlich etwas vergessen haben, oder dass Sie noch etwas erledigen müssen. Starten Sie einfach Zanshin – sobald sich etwas angesammelt hat, finden Sie es hier.</p>
+    <p xml:lang="el">Ανησυχείτε μήπως ξεχάσετε κάτι; Σας διαφεύγουν πράγματα; Με το Zanshin μπορείτε να συγκεντρώνετε τις εργασίες σας και να αδειάζετε το μυαλό σας. Σύντομα θα πάψει να σας απασχολεί τι ξεχάσατε ή τι έχετε ακόμη να κάνετε. Ανοίξτε το Zanshin και θα βρείτε εκεί ό,τι έχετε καταγράψει.</p>
     <p xml:lang="en-GB">Worried about forgetting something? Unexpected memory losses? Zanshin is here to help you. You can collect your tasks and free your mind. You will soon stop hearing this voice nagging you about what you probably forgot, or what you should do. Just fire up Zanshin, once something is collected, you are sure to find it there.</p>
     <p xml:lang="eo">Ĉu vi zorgas pri forgeso de io? Neatenditaj memorperdoj? Zanshin estas ĉi tie por helpi vin. Vi povas kolekti viajn taskojn kaj liberigi vian menson. Vi baldaŭ ĉesos aŭdi ĉi tiun voĉon ĝeni vin pri tio, kion vi verŝajne forgesis, aŭ kion vi devus fari. Nur ekbruligi Zanshin, post kiam io estas kolektita, vi certe trovos ĝin tie.</p>
     <p xml:lang="es">¿Le preocupa olvidar algo? ¿Pérdidas de memoria inesperadas? Zanshin está aquí para ayudarle. Puede recopilar sus tareas y liberar su mente. Pronto dejará de escuchar esa voz que le reprocha haberse olvidado de algo o que le dice lo que debe hacer. Solo tiene que lanzar Zanshin y, tras recopilar datos, seguramente los encontrará allí.</p>
@@ -215,6 +220,7 @@
     <p xml:lang="ca-valencia">Organitza</p>
     <p xml:lang="cs">Organizace</p>
     <p xml:lang="de">Organisieren</p>
+    <p xml:lang="el">Οργάνωση</p>
     <p xml:lang="en-GB">Organise</p>
     <p xml:lang="eo">Organizi</p>
     <p xml:lang="es">Organizar</p>
@@ -251,6 +257,7 @@
     <p xml:lang="ca-valencia">Zanshin fa que siga fàcil posar ordre a la vostra vida diària. Només cal crear alguns projectes, uns pocs contextos i començar a omplir-los de tasques. Podeu fer-ho senzillament arrossegant i deixant anar. Cal fer alguna cosa abans d'un dia determinat? Només establiu una data de venciment i es destacarà dels altres elements. Heu de treballar en un projecte? Centreu-vos en açò i veureu totes les tasques relacionades. Us afecten les tocades telefòniques? Centreu-vos en el context del telèfon per a trobar totes les tocades pendents que hàgeu de fer.</p>
     <p xml:lang="cs">Zanshin vám usnadní uspořádání vašeho každodenního života. Stačí vytvořit několik projektů, několik kontextů a začít je plnit úkoly. Můžete to udělat jednoduše pomocí drag and drop. Musíte něco stihnout do určitého dne? Stačí nastavit termín a úkol se odliší od ostatních položek. Potřebujete pracovat na projektu? Zaměřte se na něj a uvidíte všechny související úkoly. Máte chuť vyřídit telefonáty? Zaměřte se na kontext telefonu a najdete všechny nevyřízené hovory, které musíte uskutečnit.</p>
     <p xml:lang="de">Zanshin macht es Ihnen einfach, Ihre täglichen Abläufe zu ordnen. Erstellen Sie einige Projekte und Kategorien und füllen Sie sie mit Aufgaben, dies geht auch einfach per Ziehen und Ablegen. Muss etwas bis zu einem bestimmten Datum erledigt werden? Legen Sie das Fälligkeitsdatum fest – diese Aufgabe hebt sich von anderen ab. Sie müssen an einem Projekt arbeiten? Wählen sie es aus und Sie werden alle zugehörigen Aufgaben sehen. Sie müssen einige Anrufe erledigen? Wählen Sie die Kategorie für Anrufe aus, um alle anstehenden Anrufe zu sehen.</p>
+    <p xml:lang="el">Με το Zanshin βάζετε εύκολα σε τάξη την καθημερινότητά σας. Δημιουργήστε έργα και πλαίσια και προσθέστε εργασίες με μεταφορά και απόθεση. Αν κάτι πρέπει να γίνει έως μια συγκεκριμένη ημέρα, ορίστε ημερομηνία λήξης για να ξεχωρίζει από τις υπόλοιπες εργασίες. Αν θέλετε να ασχοληθείτε με ένα έργο, επιλέξτε το για να δείτε μόνο τις σχετικές εργασίες. Αν θέλετε να κάνετε τηλεφωνήματα, επιλέξτε το αντίστοιχο πλαίσιο για να βρείτε όλες τις εκκρεμείς κλήσεις.</p>
     <p xml:lang="en-GB">Zanshin makes it simple to put your daily life in order. Just create a few projects, a few contexts and start filling them with tasks. You can simply do this using drag and drop. Something has to be done before a given day? Just set a due date and it'll stand out from your other items. You need to work on a project? Focus on it and you will see all the related tasks. Feeling like dealing with your phone calls? Focus on your phone context to find all the pending calls you have to give.</p>
     <p xml:lang="eo">Zanshin faciligas ordigi vian ĉiutagan vivon. Nur kreu kelkajn projektojn, kelkajn kuntekstojn kaj komencu plenigi ilin per taskoj. Vi povas simple fari ĉi tion uzante treni kaj faligi. Ĉu io devas esti farita antaŭ difinita tago? Nur agordu limdaton kaj ĝi elstaras inter viaj aliaj aĵoj. Ĉu vi bezonas labori pri projekto? Fokusu ĝin kaj vi vidos ĉiujn rilatajn taskojn. Ĉu vi emas trakti viajn telefonvokojn? Koncentru vian telefonan kuntekston por trovi ĉiujn pritraktatajn vokojn, kiujn vi devas doni.</p>
     <p xml:lang="es">Zanshin hace que sea sencillo poner sus tareas cotidianas en orden. Solo tiene que crear algunos proyectos, algunos contextos y empezar a llenarlos con tareas. Puede conseguirlo con solo arrastrar y soltar. ¿Debe hacer algo antes de cierto día? Asigne una fecha de vencimiento para que destaque del resto de elementos. ¿Necesita trabajar en un proyecto? Céntrese en él y verá todas las tareas relacionadas. ¿Debe ocuparse de sus llamadas telefónicas? Concéntrese en el contexto del teléfono para encontrar todas las llamadas pendientes que tiene que hacer.</p>
@@ -287,6 +294,7 @@
     <p xml:lang="ca-valencia">Optimitza</p>
     <p xml:lang="cs">Optimalizace</p>
     <p xml:lang="de">Optimieren</p>
+    <p xml:lang="el">Βελτιστοποίηση</p>
     <p xml:lang="en-GB">Optimise</p>
     <p xml:lang="eo">Optimumigu</p>
     <p xml:lang="es">Optimizar</p>
@@ -324,6 +332,7 @@
     <p xml:lang="ca-valencia">Als hackers ens encanten els nostres teclats, i probablement sereu més eficient amb les mans al teclat sempre que es puga. És per açò que hem fet Zanshin amb cura per a ser completament gestionable amb el teclat. S'han afegit dreceres per a afegir tasques, moure-les a un projecte o context, navegar, etc.</p>
     <p xml:lang="cs">My hackeři milujeme naše klávesnice a pravděpodobně i vy zjistíte, že jste efektivnější, když máte ruce co nejvíce na klávesnici. Proto jsme Zanshin pečlivě navrhli tak, aby se dal ovládat zcela z klávesnice. Přidali jsme zkratky pro přidávání úkolů, jejich přesun do projektu nebo kontextu, navigaci atd.</p>
     <p xml:lang="de">Wir Hacker lieben unsere Tastaturen und möglicherweise erledigen auch Sie manches effizienter per Tastatur. Aus diesem Grund haben wir Zanshin so optimiert, dass alles per Tastatur erledigt werden kann. Wir haben für alle Funktionen Tastatur-Kurzbefehle definiert, z. B. um Aufgaben zu erstellen, sie in ein Projekt oder eine Kategorie zu verschieben, um zu navigieren usw.</p>
+    <p xml:lang="el">Εμείς οι χάκερ αγαπάμε τα πληκτρολόγιά μας, και πιθανότατα κι εσείς δουλεύετε πιο γρήγορα όταν δεν χρειάζεται να σηκώνετε τα χέρια σας από το πληκτρολόγιο. Γι’ αυτό σχεδιάσαμε το Zanshin ώστε να μπορείτε να το χειρίζεστε εξ ολοκλήρου από εκεί. Προσθέσαμε συντομεύσεις για την προσθήκη εργασιών, τη μετακίνησή τους σε έργα ή πλαίσια και την περιήγηση.</p>
     <p xml:lang="en-GB">We hackers love our keyboards, and you probably find yourself more efficient with your hands on the keyboard as much as possible. That's why we crafted Zanshin carefully to be completely drivable from the keyboard. We added shortcuts to add tasks, move them to a project or a context, navigate, etc.</p>
     <p xml:lang="eo">Ni hackers amas niajn klavarojn, kaj vi verŝajne trovos vin pli efika kun viaj manoj sur la klavaro kiel eble plej multe. Tial ni zorge ellaboris Zanshin por esti tute veturebla de la klavaro. Ni aldonis ŝparvojojn por aldoni taskojn, movi ilin al projekto aŭ kunteksto, navigi ktp.</p>
     <p xml:lang="es">A los programadores nos encanta usar el teclado, y probablemente se dé cuenta de que es más efectivo tener las manos en el teclado el máximo tiempo posible. Por ello hemos creado Zanshin para que se pueda controlar completamente con el teclado. Hemos añadido atajos de teclado para añadir tareas, moverlas a un proyecto o a un contexto, navegar, etc.</p>
@@ -360,6 +369,7 @@
     <p xml:lang="ca-valencia">Integra</p>
     <p xml:lang="cs">Integrace</p>
     <p xml:lang="de">Integrieren</p>
+    <p xml:lang="el">Ενσωμάτωση</p>
     <p xml:lang="en-GB">Integrate</p>
     <p xml:lang="eo">Integri</p>
     <p xml:lang="es">Integrar</p>
@@ -397,6 +407,7 @@
     <p xml:lang="ca-valencia">Zanshin és una aplicació de la comunitat KDE, i com a tal, desenvolupa encara més potència quan s'utilitza amb altres aplicacions de KDE o dins de l'escriptori Plasma de KDE. Utilitzeu KMail? Podeu crear una tasca des d'un correu electrònic que heu rebut i apareixerà a la safata d'entrada de Zanshin. Utilitzeu KOrganizer? Totes les vostres tasques pendents i futures apareixeran a la vista del calendari. Utilitzeu l'escriptori Plasma? Llavors podreu arreplegar des de qualsevol lloc utilitzant KRunner, escriviu «todo: Compra pomes», i trobareu estes tasques a la safata d'entrada de Zanshin, fins i tot si no s'estava executant!</p>
     <p xml:lang="cs">Zanshin je aplikace komunity KDE, a jako taková slibuje ještě větší výkon, když je používána s jinými aplikacemi KDE nebo v rámci KDE Plasma Desktop. Používáte KMail? Můžete vytvořit úkol přímo z e-mailu, který jste obdrželi, a ten se objeví v Příchozích v Zanshinu. Používáte KOrganizer? Všechny vaše úkoly po termínu a nadcházející úkoly se objeví v kalendáři. Používáte Plasma Desktop? Pak můžete sbírat úkoly odkudkoli pomocí KRunneru, stačí zadat „todo: Koupit jablka“ a tyto úkoly se objeví v doručené poště Zanshinu, i když nebyl spuštěn!</p>
     <p xml:lang="de">Zanshin ist eine Anwendung der KDE-Gemeinschaft. Als solche entfaltet sie ihre Fähigkeiten noch mehr, wenn sie zusammen mit anderen KDE-Anwendungen oder innerhalb der „KDE Plasma“-Arbeitsfläche verwendet wird. Verwenden Sie KMail? Erstellen Sie eine Aufgabe direkt aus einer empfangenen E-Mail heraus, sie erscheint dann im Posteingang von Zanshin. Verwenden Sie KOrganizer? Alle Ihre überfälligen und anstehenden Aufgaben erscheinen in der Kalender-Ansicht von Zanshin. Verwenden Sie die Plasma-Arbeitsfläche? Dann können Sie Ihre Aufgaben von überall mittels KRunner erstellen – Tippen Sie „todo: Äpfel kaufen“ und die Aufgaben landen im Posteingang von Zanshin, auch wenn Zanshin gerade nicht ausgeführt wird!</p>
+    <p xml:lang="el">Το Zanshin είναι εφαρμογή της κοινότητας KDE και προσφέρει ακόμη περισσότερες δυνατότητες μαζί με άλλες εφαρμογές KDE ή στο Plasma Desktop. Χρησιμοποιείτε το KMail; Μπορείτε να δημιουργήσετε μια εργασία απευθείας από ένα μήνυμα που λάβατε και θα εμφανιστεί στα Εισερχόμενα του Zanshin. Στο KOrganizer, όλες οι εκπρόθεσμες και οι επερχόμενες εργασίες θα εμφανίζονται στην προβολή ημερολογίου. Στο Plasma Desktop μπορείτε να καταγράφετε εργασίες από οπουδήποτε μέσω του KRunner. Πληκτρολογήστε «todo: Buy apples» και θα βρείτε την εργασία στα Εισερχόμενα του Zanshin, ακόμη κι αν η εφαρμογή δεν εκτελούνταν!</p>
     <p xml:lang="en-GB">Zanshin is an application of the KDE community, as such it unleashes even more power when used with other KDE Applications or within KDE Plasma Desktop. Using KMail? You can create a task right from an email you received and it'll appear in Zanshin's Inbox. Using KOrganizer? All your overdue and coming task will appear in the calendar view. Using Plasma Desktop? Then you can collect from anywhere using KRunner, just type in "to-do: Buy apples", and you will find that tasks in Zanshin's Inbox, even if it wasn't running!</p>
     <p xml:lang="eo">Zanshin estas aplikaĵo de la KDE-komunumo, ĉar tia ĝi liberigas eĉ pli da potenco kiam ĝi estas uzata kun aliaj KDE-Aplikoj aŭ ene de KDE Plasma Desktop. Ĉu uzi KMail? Vi povas krei taskon ĝuste de retpoŝto, kiun vi ricevis kaj ĝi aperos en la Enirkesto de Zanshin. Ĉu uzi KOrganizer? Ĉiuj via posttempa kaj venonta tasko aperos en la kalendara vido. Ĉu vi uzas Plasma Labortablo? Tiam vi povas kolekti de ie ajn uzante KRunner, simple tajpu "todo: Aĉetu pomojn", kaj vi trovos tiujn taskojn en la Enirkesto de Zanshin, eĉ se ĝi ne funkciis!</p>
     <p xml:lang="es">Zanshin es una aplicación de la comunidad KDE. Como tal, es aún más potente cuando se usa con otras aplicaciones de KDE o dentro del escritorio KDE Plasma. ¿Usa KMail? Puede crear tareas directamente desde los mensajes de correo electrónico que haya recibido para que aparezcan en la bandeja de entrada de Zanshin. ¿Usa KOrganizer? Todas las tareas vencidas y próximas a vencer aparecerán en la vista del calendario. ¿Usa el escritorio Plasma? En tal caso puede recopilar tareas de cualquier sitio usando KRunner; solo tiene que escribir «todo: Comprar manzanas» y verá dicha tarea en la bandeja de entrada de Zanshin, incluso aunque no estuviera funcionando.</p>
@@ -440,6 +451,7 @@
       <caption xml:lang="cs">Hlavní okno Zanshin</caption>
       <caption xml:lang="da">Zanshins hovedvindue</caption>
       <caption xml:lang="de">Zanshin-Hauptfenster</caption>
+      <caption xml:lang="el">Κύριο παράθυρο του Zanshin</caption>
       <caption xml:lang="en-GB">Zanshin main window</caption>
       <caption xml:lang="eo">Zanshin ĉefa fenestro</caption>
       <caption xml:lang="es">Ventana principal de Zanshin</caption>
