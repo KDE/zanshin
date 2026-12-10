@@ -22,7 +22,6 @@ target_link_libraries(testlib
     KPim6::AkonadiCore
     KPim6::AkonadiXml
     KF6::CalendarCore
-    Qt::DBus
     Qt::Test
 )
 

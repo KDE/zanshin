@@ -54,9 +54,9 @@ target_sources(akonadi PRIVATE
 set_property(TARGET akonadi PROPERTY POSITION_INDEPENDENT_CODE ON)
 
 target_link_libraries(akonadi
-    KPim6::AkonadiCalendar
     KPim6::AkonadiCore
     KPim6::AkonadiWidgets
     KF6::CalendarCore
     KF6::ConfigCore
+    KF6::I18n
 )
