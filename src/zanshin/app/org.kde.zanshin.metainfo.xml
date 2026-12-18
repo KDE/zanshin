@@ -35,6 +35,7 @@
   <name xml:lang="ka">Zanshin</name>
   <name xml:lang="ko">Zanshin</name>
   <name xml:lang="lt">Zanshin</name>
+  <name xml:lang="lv">Zanshin</name>
   <name xml:lang="my">ဇန်ရှင်</name>
   <name xml:lang="nl">Zanshin</name>
   <name xml:lang="nn">Zanshin</name>
@@ -76,6 +77,7 @@
   <summary xml:lang="ka">გასაკეთებელი საგნების მართვის აპლიკაცია</summary>
   <summary xml:lang="ko">할 일 관리 앱</summary>
   <summary xml:lang="lt">Užduočių valdymo programa</summary>
+  <summary xml:lang="lv">Uzdevumu pārvaldības lietotne</summary>
   <summary xml:lang="my">လုပ်ရန် စီမံမှု အပ္ပလီကေးရှင်း</summary>
   <summary xml:lang="nl">Beheertoepassing voor te verrichten taken</summary>
   <summary xml:lang="nn">Oppgåveliste-program</summary>
@@ -123,6 +125,7 @@
     <p xml:lang="ka">Zanshin მძლავრი, მაგრამ ადვილი აპლიკაციაა თქვენი დღიდან-დღემდე საქმეების დასაგეგმად. ის საშუალებას გაძლევთ შეამციროთ კოგნიტიური დაწოლა, ვის რისი გაკეთება სჭირდება სამსახურში, თუ პირად ცხოვრებაში. თქვენ არაფერი აღარასდროს დაგავიწყდებათ.</p>
     <p xml:lang="ko">Zanshin은 매일 할 일을 관리하는 강력하고 간단한 앱입니다. 공적 및 사적으로 할 일을 정리하고 인지 압박을 줄입니다. 더 이상 무언가를 잊어버리지 않아도 됩니다.</p>
     <p xml:lang="lt">Zanshin yra galinga, bet paprasta programa, skirta tvarkyti jūsų kasdienius veiksmus. Ji padeda susisteminti užduotis ir sumažinti jaučiamą stresą, kuris atsiranda dėl visų užduočių jūsų asmeniniame gyvenime ar darbe. Daugiau niekada nieko nebepamirškite.</p>
+    <p xml:lang="lv">Zanshin ir jaudīga, tomēr vienkārša lietotne ikdienas darbību pārvaldībai. Tā palīdz sakārtot un mazināt kognitīvo spiedienu, ko rada darāmais darbā un personīgajā dzīvē. Jūs vairs neko neaizmirsīsiet, un prāts kļūs mierīgs kā ūdens.</p>
     <p xml:lang="my">ဇန်ရှင်သည် နိစ္စဓူဝကိစ္စများကို စီမံပေးမည့် ရိုးရှင်းသော်လည်း စွမ်းရည်ပြည့်ဝလှသော အပ္ပလီကေးရှင်းတစ်ခုဖြစ်သည်။ ယင်းသည် သင်၏ အလုပ်နှင့် အိမ်နေဘဝများတွင် ဘာလုပ်ရမည်ကို စီမံရာတွင် ကူညီပေးသည်။ သင်အနေနဲ့ နောက်ထပ် ဘယ်အရာမှ မေ့တော့မည်မဟုတ်။ စိတ် ရေလိုကြည်လာပါလိမ့်မည်။</p>
     <p xml:lang="nl">Zanshin is een krachtig en toch eenvoudige toepassing voor het beheer van uw dagelijkse acties. Het helpt u bij het organiseren en reduceert de mentale druk over wat er allemaal gedaan moet worden op het persoonlijke en zakelijke vlak. U zult nooit meer iets vergeten, uw geheugen is geen zeef meer.</p>
     <p xml:lang="nn">Zanshin er eit kraftig program for å halda oversikt over daglege gjeremål. Det frigjer tankekraft du no må bruka på å halda oversikta over oppgåver du må få gjort på jobben og i privatlivet, og det syrgjer for at du ikkje lenger gløymer noko.</p>
@@ -161,6 +164,7 @@
     <p xml:lang="ka">შეგროვება</p>
     <p xml:lang="ko">수집</p>
     <p xml:lang="lt">Surinkite</p>
+    <p xml:lang="lv">Savāciet</p>
     <p xml:lang="nl">Verzamelen</p>
     <p xml:lang="nn">Samla</p>
     <p xml:lang="pl">Zbierz</p>
@@ -199,6 +203,7 @@
     <p xml:lang="ka">ნერვიულობთ, რამე არ დაგავიწყდეთ? მოულოდნელად გავიწყდებათ ყველაფერი? Zanshin-ი აქაა, რათა დაგეხმაროთ. შეგიძლიათ მოაგროვოთ თქვენი ამოცანები და დაისვენოთ. აზრებს, რომ რამე დაგავიწყდათ, მალევე მოიშორებთ. უბრალოდ გაუშვით Zanshin-ი და როგორც კი რამეს მოაგროვებთ, დარწმუნებული ბრძანდებოდეთ, რომ ის იქ გელოდებათ.</p>
     <p xml:lang="ko">무언가를 잊어버리는 것을 걱정하셨나요? 갑자기 무언가가 안 떠오르나요? Zanshin이 있습니다. 작업 목록을 모아 두고 안심할 수 있습니다. 내가 무엇을 잊었는지, 또는 내가 무엇을 해야 할지를 다른 사람을 통해서 듣지 않아도 됩니다. Zanshin을 사용하여 무언가를 수집하면 반드시 찾을 수 있습니다.</p>
     <p xml:lang="lt">Baiminatės, jog galite kažką pamiršti? Netikėti atminties sutrikimai? Zanshin yra čia, kad jums padėtų. Galite surinkti užduotis ir išlaisvinti savo protą. Netrukus, nustosite girdėję tą balsą, nuolatos zyziantį apie tai, ką, tikriausiai, pamiršote ar ką turėtumėte padaryti. Tiesiog įjunkite Zanshin ir, viską surinkę, būsite tikri, jog visa tai galite rasti ten.</p>
+    <p xml:lang="lv">Bažas kaut ko aizmirst? Negaidīti atmiņas zudumi? Zanshin ir šeit, lai palīdzētu. Varat savākt savus uzdevumus un atbrīvot prātu. Drīz vairs nedzirdēsiet balsi, kas māc par to, ko droši vien aizmirsāt vai kas jāizdara. Vienkārši palaidiet Zanshin — kad kaut kas ir savākts, to tur noteikti atradīsiet.</p>
     <p xml:lang="nl">Zorgen over iets vergeten? Onverwacht verlies van geheugen? Zanshin is hier om u te helpen. U kunt uw taken verzamelen en uw geest bevrijden. U zult spoedig stoppen met in gedachten te zeuren over wat u waarschijnlijk vergeten bent of wat u zou doen. Start Zanshin, nadat er iets is verzameld, u weet zeker dat het hier te vinden is.</p>
     <p xml:lang="nn">Redd for å gløyma ting? Plaga av hukommelstap? Zanshin kan hjelpa! Her kan du samla gjeremåla dine og sleppa å hugsa på dei. Du slepp òg fri frå røysta som heile tida masar på deg om at det er noko du har gløymt, eller at det er noko du må hugsa å gjera. Berre start Zanshin, for når gjeremålet er registrert, finn du det der.</p>
     <p xml:lang="pl">Obawiasz się, że czegoś zapomnisz? Nieoczekiwane zaniki pamięci? Zanshin jest tu po to, aby pomóc. Możesz zebrać swoje zadania i uwolnić od nich swój umysł. Niedługo przestaniesz słyszeć ten głos w swojej głowie, nakazujący ci zrobienie czegoś, o czym prawdopodobnie nie pamiętasz lub czegoś, o czym wiesz, że musisz zrobić. Wystarczy, że uruchomisz Zanshin, bo gdy coś w nim zebrałeś, to możesz być pewien, że to się tam znajduje.</p>
@@ -236,6 +241,7 @@
     <p xml:lang="ka">ორგანიზება</p>
     <p xml:lang="ko">정리</p>
     <p xml:lang="lt">Tvarkykite</p>
+    <p xml:lang="lv">Sakārtojiet</p>
     <p xml:lang="nl">Organiseren</p>
     <p xml:lang="nn">Organiser</p>
     <p xml:lang="pl">Uporządkuj</p>
@@ -273,6 +279,7 @@
     <p xml:lang="ka">Zanshin-ი გაგიმარტივებთ თქვენს ყოველდღიურ ცხოვრებას. შექმენით რამდენიმე პროექტი, რამდენიმე კონტექსტი და შეავსეთ ისინი ამოცანებით. ეს მარტივია, უბრალოდ გადაათრიეთ და დაყარეთ ზედ. რამე გაქვთ გასაკეთებელი კონკრეტულ თარიღამდე? დააყენეთ თარიღი და ის სხვა ჩანაწერებისგან გამოკვეთილი იქნება. პროექტზე გჭირდებათ, იმუშაოთ? გადართეთ ფოკუსი და ყველა შესაბამის ამოცანას დაინახავთ. დაიღალეთ სატელეფონო ზარებით? გადაიტანეთ ფოკუსი ტელეფონის კონტექსტზე, რათა დაინახოთ ყველა ზარი, რომლის განხორციელებაც გჭირდებათ.</p>
     <p xml:lang="ko">Zanshin은 일상 생활을 간단하게 정리할 수 있습니다. 프로젝트와 문맥을 생성하고 할 일을 할당하십시오. 드래그 앤 드롭을 사용할 수 있습니다. 특정한 날짜 전에 무언가를 끝내야 하나요? 만료 기한을 설정하면 다른 항목보다 우선하여 표시됩니다. 프로젝트에 집중해야 하나요? 포커스를 맞추면 관련된 할 일을 볼 수 있습니다. 전화 통화에 집중해야 하나요? 문맥을 전화 통화로 설정하여 다가오는 통화를 확인할 수 있습니다.</p>
     <p xml:lang="lt">Zanshin leidžia lengvai sutvarkyti savo gyvenimą. Tiesiog sukurkite kelis projektus, kelis kontekstus ir pradėkite pildyti juos užduotimis. Galite tai atlikti tiesiog vilkdami. Kažkas turi būti atlikta anksčiau nurodytos dienos? Tiesiog nustatykite galutinį terminą ir užduotis išsiskirs iš visų kitų elementų. Turite dirbti prie projekto? Fokusuokite jį ir pamatysite visas su juo susijusias užduotis. Jaučiate, jog galėtumėte padirbėti prie pokalbių telefonu? Fokusuokite telefono kontekstą ir suraskite visus laukiančius skambučius, kuriuos turite atlikti.</p>
+    <p xml:lang="lv">Ar Zanshin ikdienas dzīvi ir vienkārši sakārtot. Izveidojiet dažus projektus, dažus kontekstus un sāciet tos pildīt ar uzdevumiem. To var izdarīt, vienkārši ievelkot un nometot. Kaut kas jāizdara līdz noteiktai dienai? Iestatiet izpildes termiņu, un tas izcelsies starp citiem vienumiem. Jāstrādā pie projekta? Koncentrējieties uz to, un redzēsiet visus saistītos uzdevumus. Gribat nokārtot tālruņa zvanus? Koncentrējieties uz tālruņa kontekstu, lai atrastu visus gaidošos zvanus, kas jāveic.</p>
     <p xml:lang="nl">Zanshin maakt het eenvoudig om uw dagelijkse leven op orde te houden. Maak gewoon een paar projecten aan, een paar contexten en begin met het vullen ervan met taken. U kunt dat eenvoudig doen met slepen en loslaten. Moet er iets gedaan worden vóór een bepaalde dag? Stel een einddatum in en het zal er uitspringen tussen uw andere gegevens. Moet u aan een project werken? Focus erop en u zult alle gerelateerde taken zien. Hebt u het gevoel dat u telefoontjes moet plegen? Focus op uw telefooncontext om alle wachtende gesprekken te vinden die u nog hebt te doen.</p>
     <p xml:lang="nn">Zanshin gjer det lett å organisera kvardagen. Opprett nokre prosjekt og kontekstar, og fyll dei med oppgåver. Dette gjer du enkelt med dra-og-slepp. Har du noko som må vera ferdig innan ein viss dato? Gje oppgåva ein tidsfrist, så vert ho lett synleg. Skal du arbeida på eit prosjekt? Fokuser på det for å sjå berre alle tilhøyrande oppgåver. Lyst til å snakka i telefonen? Fokuser på telefon-konteksten for ei oversikt over alle planlagde samtalar.</p>
     <p xml:lang="pl">Zanshin upraszcza porządkowanie twojego codziennego życia. Wystarczy, że stworzysz kilka projektów, kilka kontekstów i zaczniesz wypełniać je zadaniami. Możesz to zrobić poprzez zwykłe przeciąganie i upuszczanie. Coś musi być ukończone przed danym dniem. Wystarczy, że ustawisz datę zakończenia, a takie zadanie będzie się wyróżniać do innych. Musisz popracować nad jakimś projektem? Skup się na nim, a zobaczysz wszystkie zadania z nim związane. Masz ochotę rozprawić się ze swoimi rozmowami telefonicznymi? Skup się na kontekście telefonu, aby wyświetlić wszystkie oczekiwane rozmowy, które musisz wykonać.</p>
@@ -310,6 +317,7 @@
     <p xml:lang="ka">ოპტიმიზაცია</p>
     <p xml:lang="ko">최적화</p>
     <p xml:lang="lt">Optimizuokite</p>
+    <p xml:lang="lv">Optimizējiet</p>
     <p xml:lang="nl">Optimaliseren</p>
     <p xml:lang="nn">Optimer</p>
     <p xml:lang="pl">Zoptymalizuj</p>
@@ -348,6 +356,7 @@
     <p xml:lang="ka">ჩვენ, პროგრამისტებს, ძალიან გვიყვარს ჩვენი კლავიატურები და თქვენც ალბათ უფრო და უფრო კომფორტულად გრძნობთ თავს კრეფისას. Zanshin-ი ზუსტად ამიტომ არსებობს. ის სრულად მართვადია კლავიატურიდან. ყველაფერს, ამოცანების დამატებას, მათი პროექტში გადატანას, კონტექსტის დამატებას, ნავიგაციას და ა.შ. თავისი მალსახმობები გააჩნია.</p>
     <p xml:lang="ko">해커들은 키보드를 좋아합니다. 키보드에서 손을 떼지 않고 최대한의 작업을 함으로서 효율을 향상시킬 수도 있습니다. 그래서 Zanshin을 키보드만으로 사용할 수 있도록 설계했습니다. 할 일 탐색, 프로젝트나 문맥으로 이동 등을 키보드 단축키로 할 수 있습니다.</p>
     <p xml:lang="lt">Mums, programišiams, patinka klaviatūros, taip pat ir jums, galbūt, teko pastebėti, jog dirbate efektyviau, kai kuo daugiau laikote rankas ant klaviatūros. Štai kodėl, mes Zanshin programą rūpestingai sukūrėme taip, kad ji būtų valdoma klaviatūra. Mes pridėjome sparčiųjų klavišų, skirtų pridėti užduotis, perkelti jas į projektą ar kontekstą, naršyti ir t.t.</p>
+    <p xml:lang="lv">Mēs, hakeri, mīlam savas tastatūras, un, visticamāk, arī jums ir vieglāk strādāt efektīvi, ja rokas pēc iespējas ilgāk paliek uz tastatūras. Tāpēc Zanshin ir rūpīgi veidots tā, lai to varētu pilnībā vadīt ar tastatūru. Mēs pievienojām saīsnes uzdevumu pievienošanai, pārvietošanai uz projektu vai kontekstu, navigācijai u. c.</p>
     <p xml:lang="nl">Wij hackers houden van ons toetsenbord en u vindt uzelf efficiënter met uw handen zo veel mogelijke op het toetsenbord. Dat is waarom we Zanshin zorgvuldig hebben ontworpen om volledig te besturen vanaf het toetsenbord. We hebben sneltoetsen toegevoegd aan taken, ze verplaatsen naar een project of een context, navigeren, etc.</p>
     <p xml:lang="nn">Dataentusiastar elskar tastaturet, og ein er gjerne meir effektiv med fingrane mest mogleg plassert der. Me har derfor utforma Zanshin slik at alt kan gjerast via tastaturet. Me har blant anna snøgg­tastar for å leggja til oppgåver, flytta dei til prosjekt eller kontekstar og til å navigera.</p>
     <p xml:lang="pl">My hakerzy uwielbiamy swoje klawiatury i prawdopodobnie czujemy się bardziej wydajnymi, gdy nie odrywamy naszych rąk od klawiatury. Z tego powodu dołożyliśmy starań przy tworzeniu Zanshin, aby móc go całkowicie obsługiwać z klawiatury. Dodaliśmy skróty do dodawania zadań, przenoszenia ich do projektów lub kontekstów, a także skróty do przemieszczania się, itp.</p>
@@ -385,6 +394,7 @@
     <p xml:lang="ka">ინტეგრირება</p>
     <p xml:lang="ko">통합</p>
     <p xml:lang="lt">Integruokite</p>
+    <p xml:lang="lv">Integrējiet</p>
     <p xml:lang="nl">Integreren</p>
     <p xml:lang="nn">Integrer</p>
     <p xml:lang="pl">Scal</p>
@@ -423,6 +433,7 @@
     <p xml:lang="ka">Zanshin არის KDE საზოგადოების აპლიკაციაა, რადგან ის კიდევ უფრო მეტ ენერგიას ხსნის სხვა KDE პროგრამებთან ან KDE Plasma Desktop- ში გამოყენებისას. KMail– ის გამოყენებით? თქვენ შეგიძლიათ შექმნათ დავალება თქვენს მიერ მიღებული ელ.წერილიდან და ის გამოჩნდება Zanshin's Inbox- ში. KOrganizer- ის გამოყენებით? ყველა თქვენი დაგვიანებული და მომავალი ამოცანა გამოჩნდება კალენდარული თვალსაზრისით. პლაზმური კომპიუტერის გამოყენებით? შემდეგ შეგიძლიათ შეაგროვოთ ნებისმიერი ადგილიდან KRunner– ის გამოყენებით, უბრალოდ ჩაწერეთ "todo: შეიძინეთ ვაშლი" და ნახავთ ამ დავალებებს Zanshin' Inbox– ში, მაშინაც კი, თუ ის არ მუშაობდა!</p>
     <p xml:lang="ko">Zanshin은 KDE 커뮤니티의 앱입니다. 다른 KDE 앱이나 Plasma 데스크톱과 함께 사용하면 다양한 기능을 사용할 수 있습니다. KMail을 사용하시나요? 받은 이메일에서 할 일을 만들면 Zanshin에 바로 표시됩니다. KOrganizer를 사용하시나요? 캘린더 보기에 모든 할 일이 표시됩니다. Plasma 데스크톱을 사용하시나요? KRunner를 사용하여 "할 일: 사과 사기"와 같이 입력하면 어디서든지 목록에 추가할 수 있으며, Zanshin이 실행 중이 아니어도 해당 할 일이 추가됩니다!</p>
     <p xml:lang="lt">Zanshin yra KDE bendruomenės programa, todėl ji išlieja dar daugiau galios tada, kai naudojama KDE Plasma darbalaukio aplinkoje ar kartu su kitomis KDE programomis. Naudojate KMail? Galite sukurti užduotį tiesiog gautame el. laiške ir ji atsidurs Zanshin programos „Gauta“ aplanke. Naudojate KOrganizer? Visos jūsų pavėluotos ir artėjančios užduotys atsiras kalendoriaus rodinyje. Naudojate Plasma darbalaukio aplinką? Tada galite rinkti užduotis iš bet kur naudodami KRunner, tiesiog parašykite „todo: Nusipirkti obuolių“ ir atrasite tas užduotis programos Zanshin „Gauta“ aplanke netgi tuo atveju, jei ji nebuvo paleista!</p>
+    <p xml:lang="lv">Zanshin ir KDE kopienas lietotne, tāpēc tā atraisa vēl lielāku jaudu, ja to lieto kopā ar citām KDE lietotnēm vai KDE Plasma darbvirsmā. Lietojat KMail? Uzdevumu var izveidot tieši no saņemtā e-pasta, un tas parādīsies Zanshin iesūtnē. Lietojat KOrganizer? Visi nokavētie un gaidāmie uzdevumi parādīsies kalendāra skatā. Lietojat Plasma darbvirsmu? Tad varat vākt uzdevumus no jebkuras vietas ar KRunner — vienkārši ierakstiet „todo: Nopirkt ābolus“, un uzdevumu atradīsiet Zanshin iesūtnē, pat ja tas nedarbojās!</p>
     <p xml:lang="nl">Zanshin is een toepassing van de KDE-gemeenschap, daarom maakt het nog meer energie vrij wanneer het gebruikt wordt met andere KDE-toepassingen of in het KDE Plasma bureaublad. KMail in gebruik? U kunt een taak aanmaken direct uit een e-mail die u ontving en het zal in het postvak in van Zanshin verschijnen. KOrganizer in gebruik? Al uw over tijd en aankomende taken zullen in de agendaweergave verschijnen. Plasma bureaublad in gebruik? U kunt dan vanaf overal met KRunner zaken verzamelen, typ "todo: Appel kopen" en u zult deze taak in het postvak in van Zanshin vinden, zelfs als het niet actief was!</p>
     <p xml:lang="nn">Zanshin er eit program frå KDE-fellesskapet. Det er derfor endå kraftigare om du brukar det saman med andre KDE-program eller via Plasma-skrivebordet. KMail-brukar? Du kan leggja til ei ny oppgåve direkte frå ein e-post du har motteke. Oppgåva vert vist i Zanshin-innboksen. KOrganizer-brukar? Alle forfalne og framtidige oppgåver vert automatisk viste i kalendervisinga. Plasma Desktop-brukar? Du kan leggja til nye oppgåver direkte frå KRunner ved å skriva for eksempel «todo: Kjøpa eple». Oppgåva dukkar automatisk opp i Zanshin-innboksen (også om programmet ikkje køyrer).</p>
     <p xml:lang="pl">Zanshin jest aplikacją społeczności KDE, a więc daje nawet więcej możliwości, gdy będzie używana z innymi aplikacjami KDE lub na Pulpicie Plazmy KDE. Używasz KMaila? Zatem będziesz mógł utworzyć zadanie prosto z wiadomości, którą odebrałeś i pojawi się ona w skrzynce odbiorczej Zanshin. Używasz KOrgranizera? Wszystkie twoje przedawnione i nadchodzące zadania pojawią się w widoku kalendarza. Używasz Pulpitu Plazmy? Zatem będziesz mógł zbierać dane ze wszystkich miejsc przy użyciu KRunnera, wystarczy wpisać "todo: Kup jabłka" i zadanie to trafi do skrzynki odbiorczej Zanshin, nawet gdy nie był on uruchomiony!</p>
@@ -475,6 +486,7 @@
       <caption xml:lang="ka">Zanshin -ის მთავარი ფანჯარა</caption>
       <caption xml:lang="ko">Zanshin 주 창</caption>
       <caption xml:lang="lt">Zanshin pagrindinis langas</caption>
+      <caption xml:lang="lv">Zanshin galvenais logs</caption>
       <caption xml:lang="my">ဇန်ရှင် ပင်မဝင်းဒိုး</caption>
       <caption xml:lang="nl">Hoofdvenster van Zanshin</caption>
       <caption xml:lang="nn">Hovudvindauget i Zanshin</caption>
