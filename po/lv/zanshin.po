@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: zanshin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-04-17 00:45+0000\n"
-"PO-Revision-Date: 2026-12-16 09:52+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -51,7 +51,7 @@ msgstr "Pievienot resursu"
 #: src/akonadi/akonadiconfigdialog.cpp:57
 #, kde-format
 msgid "Remove resource"
-msgstr "Izņemt resursu"
+msgstr "Noņemt resursu"
 
 #: src/akonadi/akonadiconfigdialog.cpp:64
 #, kde-format
@@ -86,7 +86,7 @@ msgstr "Neizdevās pievienot uzdevumu %1"
 #: src/presentation/alltaskspagemodel.cpp:46
 #, kde-format
 msgid "Cannot remove task %1"
-msgstr "Neizdevās izņemt uzdevumu %1"
+msgstr "Neizdevās noņemt uzdevumu %1"
 
 #: src/presentation/alltaskspagemodel.cpp:56
 #: src/presentation/contextpagemodel.cpp:70
@@ -131,12 +131,12 @@ msgstr "Neizdevās pievienot kontekstu %1"
 #: src/presentation/availablepagesmodel.cpp:127
 #, kde-format
 msgid "Cannot remove project %1"
-msgstr "Neizdevās izņemt projektu %1"
+msgstr "Neizdevās noņemt projektu %1"
 
 #: src/presentation/availablepagesmodel.cpp:130
 #, kde-format
 msgid "Cannot remove context %1"
-msgstr "Neizdevās izņemt kontekstu %1"
+msgstr "Neizdevās noņemt kontekstu %1"
 
 #: src/presentation/availablepagesmodel.cpp:139
 #, kde-format
@@ -211,7 +211,7 @@ msgstr "Neizdevās pievienot uzdevumu %1 kontekstā %2"
 #: src/presentation/contextpagemodel.cpp:61
 #, kde-format
 msgid "Cannot remove task %1 from context %2"
-msgstr "Neizdevās izņemt uzdevumu %1 no konteksta %2"
+msgstr "Neizdevās noņemt uzdevumu %1 no konteksta %2"
 
 #: src/presentation/contextpagemodel.cpp:111
 #, kde-format
@@ -231,7 +231,7 @@ msgstr "Neizdevās pievienot uzdevumu %1 iesūtnē"
 #: src/presentation/inboxpagemodel.cpp:46
 #, kde-format
 msgid "Cannot remove task %1 from Inbox"
-msgstr "Neizdevās izņemt uzdevumu %1 no iesūtnes"
+msgstr "Neizdevās noņemt uzdevumu %1 no iesūtnes"
 
 #: src/presentation/inboxpagemodel.cpp:96
 #, kde-format
@@ -246,7 +246,7 @@ msgstr "Neizdevās pievienot uzdevumu %1 projektā %2"
 #: src/presentation/projectpagemodel.cpp:58
 #, kde-format
 msgid "Cannot remove task %1 from project %2"
-msgstr "Neizdevās izņemt uzdevumu %1 no projekta %2"
+msgstr "Neizdevās noņemt uzdevumu %1 no projekta %2"
 
 #: src/presentation/projectpagemodel.cpp:108
 #, kde-format
@@ -276,7 +276,7 @@ msgstr "Neizdevās pievienot uzdevumu %1 darbdienā"
 #: src/presentation/workdaypagemodel.cpp:51
 #, kde-format
 msgid "Cannot remove task %1 from Workday"
-msgstr "Neizdevās izņemt uzdevumu %1 no darbdienas"
+msgstr "Neizdevās noņemt uzdevumu %1 no darbdienas"
 
 #: src/presentation/workdaypagemodel.cpp:102
 #, kde-format
@@ -301,7 +301,7 @@ msgstr "Jauns konteksts"
 #: src/widgets/availablepagesview.cpp:62
 #, kde-format
 msgid "Remove Page"
-msgstr "Izņemt lapu"
+msgstr "Noņemt lapu"
 
 #: src/widgets/availablepagesview.cpp:91
 #, kde-format
@@ -414,7 +414,7 @@ msgstr "Pievienot pielikumu…"
 #: src/widgets/editorview.ui:100
 #, kde-format
 msgid "Remove Attachment"
-msgstr "Izņemt pielikumu"
+msgstr "Noņemt pielikumu"
 
 #. i18n: ectx: property (text), widget (QPushButton, startTodayButton)
 #: src/widgets/editorview.ui:121
@@ -499,7 +499,7 @@ msgstr "Jauns uzdevums"
 #: src/widgets/pageview.cpp:188
 #, kde-format
 msgid "Remove Task"
-msgstr "Izņemt uzdevumu"
+msgstr "Noņemt uzdevumu"
 
 #: src/widgets/pageview.cpp:196
 #, kde-format
